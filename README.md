@@ -51,3 +51,5 @@ forge test
 
 Solidity 0.8.28. `test/utils/HarborFixture.sol` deploys and wires the core system, and
 `test/utils/HarborPeripheryFixture.sol` adds the treasury products on top of it.
+
+<!-- Touched 2026-12-09 so Burns re-indexes this branch; no code change. -->
